@@ -26,6 +26,29 @@ document.getElementById("openInvitation").addEventListener("click", () => {
   mainInvitation.scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
+const countdown = document.getElementById("countdown");
+// 23 de diciembre de 2026, 4:00 p. m. en Colombia (UTC-5).
+const eventStartsAt = new Date(Date.UTC(2026, 11, 23, 21, 0, 0));
+const countdownParts = {
+  days: document.getElementById("countdownDays"),
+  hours: document.getElementById("countdownHours"),
+  minutes: document.getElementById("countdownMinutes"),
+  seconds: document.getElementById("countdownSeconds")
+};
+function updateCountdown() {
+  const remaining = eventStartsAt.getTime() - Date.now();
+  if (remaining <= 0) {
+    countdown.innerHTML = '<p class="countdown-finished">¡Hoy celebramos juntos!</p>';
+    return;
+  }
+  countdownParts.days.textContent = Math.floor(remaining / 86400000);
+  countdownParts.hours.textContent = String(Math.floor((remaining % 86400000) / 3600000)).padStart(2, "0");
+  countdownParts.minutes.textContent = String(Math.floor((remaining % 3600000) / 60000)).padStart(2, "0");
+  countdownParts.seconds.textContent = String(Math.floor((remaining % 60000) / 1000)).padStart(2, "0");
+}
+updateCountdown();
+window.setInterval(updateCountdown, 1000);
+
 const button = document.getElementById("rsvpButton");
 button.addEventListener("click", (event) => {
   if (!invitation.whatsapp) {
@@ -36,15 +59,6 @@ button.addEventListener("click", (event) => {
   button.href = `https://wa.me/${invitation.whatsapp}?text=${encodeURIComponent(invitation.message)}`;
   button.target = "_blank";
   button.rel = "noopener noreferrer";
-});
-
-const mobilePreviewToggle = document.getElementById("mobilePreviewToggle");
-mobilePreviewToggle.addEventListener("click", () => {
-  const enabled = document.body.classList.toggle("mobile-preview");
-  mobilePreviewToggle.setAttribute("aria-pressed", String(enabled));
-  mobilePreviewToggle.querySelector("span:last-child").textContent = enabled ? "Vista normal" : "Ver en celular";
-  mobilePreviewToggle.setAttribute("aria-label", enabled ? "Volver a la vista normal" : "Ver la página en formato celular");
-  window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 // Álbum familiar: configura la URL del despliegue de Google Apps Script.
