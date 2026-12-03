@@ -1,0 +1,419 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta name="theme-color" content="#f8e9e8">
+
+  <meta
+    name="description"
+    content="Una invitación muy especial para celebrar la llegada de nuestra princesa Antonella. Acompáñanos a vivir una tarde llena de amor y momentos mágicos."
+  >
+
+  <meta property="og:title" content="Baby Shower de Antonella">
+  <meta
+    property="og:description"
+    content="Una dulce espera, una historia llena de amor y una celebración muy especial."
+  >
+  <meta property="og:type" content="website">
+
+  <title>Baby Shower de Antonella | Una dulce espera</title>
+
+  <!-- Tipografías elegantes de la invitación -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Hoja de estilos original: se conserva -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Decoración ambiental -->
+  <div
+    class="ambient ambient-one".
+    aria-hidden="true"
+  ></div>
+
+  <div
+    class="ambient ambient-two"
+    aria-hidden="true"
+  ></div>
+
+
+  <main class="invitation">
+
+    <!-- Música de fondo: se activa al abrir la invitación -->
+    <audio
+      id="backgroundMusic"
+      src="musica-indigo.mp3"
+      preload="auto"
+      loop
+    ></audio>
+
+
+    <!-- =========================================
+         PORTADA PRINCIPAL
+    ========================================== -->
+
+    <section
+      class="cover"
+      id="portada"
+      aria-label="Portada de la invitación de Antonella"
+    >
+
+      <img
+        class="cover-image"
+        src="portada-antonella.png"
+        alt="Decoración elegante de Baby Shower en tonos rosa y dorado"
+        fetchpriority="high"
+      >
+
+      <div
+        class="gold-frame"
+        aria-hidden="true"
+      >
+        <span></span>
+      </div>
+
+    </section>
+
+
+    <!-- Botón para descubrir la invitación -->
+
+    <div class="cover-action">
+
+      <button
+        class="cover-open"
+        id="openInvitation"
+        type="button"
+        aria-label="Descubrir la invitación de Antonella"
+        aria-controls="invitacion"
+      >
+
+        <span>ABRIR INVITACIÓN</span>
+
+        <span
+          class="cover-open-arrow"
+          aria-hidden="true"
+        >
+          ↓
+        </span>
+
+      </button>
+
+    </div>
+
+
+    <!-- =========================================
+         CONTENIDO DE LA INVITACIÓN
+    ========================================== -->
+
+    <section
+      class="main-invitation"
+      id="invitacion"
+      aria-label="Contenido de la invitación"
+      hidden
+    >
+
+
+      <!-- BIENVENIDA -->
+
+      <section
+        class="welcome-section"
+        aria-label="Mensaje de bienvenida"
+      >
+
+        <div
+          class="welcome-art"
+          role="img"
+          aria-label="Decoración de cuento de princesa con flores, globos y un osito"
+        ></div>
+
+        <div class="welcome-veil"></div>
+
+        <div class="welcome-frame" aria-hidden="true"><span></span></div>
+
+
+        <div class="welcome-copy">
+
+
+          <div class="welcome-brand">
+
+            <span>UNA DULCE ESPERA</span>
+
+            <i aria-hidden="true"></i>
+
+            <span>CELEBRACIÓN DE AMOR</span>
+
+          </div>
+
+
+          <p class="welcome-kicker">
+            UNA HISTORIA LLENA DE AMOR
+            ESTÁ POR COMENZAR
+          </p>
+
+
+          <div
+            class="tiny-heart"
+            aria-hidden="true"
+          >
+            ♡
+          </div>
+
+
+          <h1>
+            ¡Estás invitado<br>
+            a un cuento<br>
+            <em>muy especial!</em>
+          </h1>
+
+
+          <div
+            class="welcome-divider"
+            aria-hidden="true"
+          >
+            <span>♡</span>
+          </div>
+
+
+          <p class="welcome-message">
+            Con mucha ilusión queremos celebrar<br>
+            la próxima llegada de nuestra princesa
+          </p>
+
+
+          <p class="welcome-name">
+            Antonella
+          </p>
+
+          <div class="parents-names">
+            <p>Con amor, sus papás</p>
+            <h2>Marianela Correa <span>&amp;</span> Cristian Sanabria</h2>
+          </div>
+
+
+          <p class="welcome-submessage">
+            Acompáñanos a compartir una tarde<br>
+            llena de amor, sonrisas y momentos mágicos.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================================
+           DETALLES DEL EVENTO
+      ========================================== -->
+
+      <section
+        class="event-section"
+        aria-labelledby="eventTitle"
+      >
+
+        <p class="eyebrow">
+          Guarda la fecha
+        </p>
+
+
+        <h2 id="eventTitle">
+          Detalles de la celebración
+        </h2>
+
+
+        <div class="event-cards">
+
+
+          <article class="event-card">
+
+            <span
+              class="event-symbol"
+              aria-hidden="true"
+            >
+              01
+            </span>
+
+            <h3>Fecha</h3>
+
+            <p class="event-date">
+              23 de diciembre
+            </p>
+
+          </article>
+
+
+
+          <article class="event-card">
+
+            <span
+              class="event-symbol"
+              aria-hidden="true"
+            >
+              02
+            </span>
+
+            <h3>Hora</h3>
+
+            <p>
+              4:00 p. m.
+            </p>
+
+          </article>
+
+
+
+          <article class="event-card">
+
+            <span
+              class="event-symbol"
+              aria-hidden="true"
+            >
+              03
+            </span>
+
+            <h3>Lugar</h3>
+
+            <p>
+              Vereda Limón,<br>sector La Cancha
+            </p>
+
+          </article>
+
+
+        </div>
+
+
+        <p class="event-note">
+          ¡Te esperamos para celebrar juntos!
+        </p>
+
+      </section>
+
+
+      <!-- ÁLBUM FAMILIAR -->
+      <section class="gallery-section" aria-labelledby="galleryTitle">
+        <div class="section-ornament" aria-hidden="true">♡</div>
+        <p class="eyebrow">Recuerdos para compartir</p>
+        <h2 id="galleryTitle">Fotos del baby shower</h2>
+        <p class="gallery-intro">Comparte hasta 4 fotos de este día tan especial. Marianela y Cristian podrán verlas después.</p>
+        <div class="gallery-content">
+          <label class="gallery-upload" id="galleryUploadLabel" for="galleryFiles">♡ <span>Elegir fotos</span></label>
+          <input id="galleryFiles" type="file" accept="image/*" multiple hidden>
+          <p class="gallery-status" id="uploadStatus" role="status" aria-live="polite">Puedes compartir hasta 4 fotos.</p>
+          <div class="upload-progress" id="uploadProgress" hidden role="status" aria-live="polite">
+            <span class="upload-spinner" aria-hidden="true"></span>
+            <span id="uploadProgressText">Preparando fotos…</span>
+          </div>
+        </div>
+        <div class="gallery-family-access" id="galleryFamilyAccess">
+        <div class="gallery-content" id="galleryContent" hidden>
+          <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+        </div>
+        <p class="gallery-status" id="galleryStatus" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+
+
+      <!-- =========================================
+           CONFIRMACIÓN DE ASISTENCIA
+      ========================================== -->
+
+      <section
+        class="rsvp-section"
+        aria-labelledby="rsvpTitle"
+      >
+
+        <div
+          class="section-ornament"
+          aria-hidden="true"
+        >
+          ♡
+        </div>
+
+
+        <p class="eyebrow">
+          Nos encantará verte
+        </p>
+
+
+        <h2 id="rsvpTitle">
+          ¿Nos acompañas?
+        </h2>
+
+
+        <p>
+          Tu presencia hará este día aún más especial.
+          Confírmanos cuando tengas oportunidad.
+        </p>
+
+
+        <a
+          class="rsvp"
+          id="rsvpButton"
+          href="#"
+          aria-label="Confirmar asistencia al Baby Shower de Antonella por WhatsApp"
+        >
+
+          Confirmar asistencia
+
+          <span aria-hidden="true">
+            →
+          </span>
+
+        </a>
+
+
+        <p class="footer-note">
+          Con amor, nuestra familia
+        </p>
+
+      </section>
+
+
+
+      <!-- =========================================
+           PIE DE LA INVITACIÓN
+      ========================================== -->
+
+      <footer class="site-footer">
+
+        ANTONELLA ·
+        UN PEQUEÑO MILAGRO ESTÁ POR LLEGAR
+
+      </footer>
+
+
+    </section>
+
+  </main>
+
+  <button class="mobile-preview-toggle" id="mobilePreviewToggle" type="button" aria-pressed="false">
+    <span class="phone-icon" aria-hidden="true"></span>
+    <span>Ver en celular</span>
+  </button>
+
+  <!-- JavaScript original: se conserva -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+

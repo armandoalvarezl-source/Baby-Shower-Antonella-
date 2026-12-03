@@ -1,0 +1,30 @@
+INVITACIÓN BABY SHOWER — SITIO WEB
+
+Archivos:
+- index.html: estructura y contenido de la invitación.
+- styles.css: diseño, colores, tipografía y adaptación a celular.
+- script.js: botón para confirmar asistencia por WhatsApp.
+
+PARA PERSONALIZAR:
+1. Abre index.html en el navegador para ver la invitación.
+2. Cambia textos de fecha, lugar, hora y nombre de bebé en index.html.
+3. En script.js, completa whatsapp con el número, por ejemplo 573001234567.
+4. Para publicar gratis, puedes subir la carpeta a GitHub Pages o Netlify.
+
+La página usa Google Fonts; requiere conexión a internet para cargar esas tipografías. El diseño principal funciona sin ellas.
+
+ÁLBUM FAMILIAR DE FOTOS:
+1. Entra en https://script.google.com con la cuenta Google que guardará las fotos y crea un proyecto.
+2. Copia el contenido de drive-fotos-apps-script.gs al editor y guarda.
+3. Ejecuta createGalleryFolder() una vez y acepta los permisos de Google Drive. La carpeta se creará en esa cuenta.
+4. Implementa > Nueva implementación > Aplicación web. Ejecutar como: tu cuenta. Quién tiene acceso: Cualquier persona. Copia la URL que termina en /exec.
+5. La URL de implementación ya está conectada en script.js. Si vuelves a implementar el Apps Script, actualiza allí la URL /exec.
+6. Publica de nuevo la página web. La clave configurada es antonella2026*.
+
+Las imágenes se limitan a 8 MB y se guardan en la carpeta de Drive. Para mostrar miniaturas, el script da a cada archivo permiso de lectura para cualquiera que tenga su enlace. La clave controla el acceso a la interfaz del álbum, pero no impide que alguien reenvíe un enlace directo a una foto.
+
+- drive-fotos-apps-script.gs: backend opcional para el álbum de Google Drive.
+
+Actualización de permisos del álbum: los invitados pueden subir hasta 4 fotos sin escribir la clave. La clave antonella2026* se pide únicamente en “Acceso familiar” para que Marianela y Cristian vean la galería. El límite de cuatro se aplica por navegador/dispositivo (identificador guardado localmente); sin cuentas individuales no se puede garantizar un límite por persona si usan varios dispositivos o borran sus datos.
+
+ACCESO FAMILIAR: la sección de clave permanece oculta hasta el 24 de diciembre de 2026, el día después de la fecha del evento configurada (23 de diciembre). Los invitados solo ven la opción de subir fotos. Tras habilitarse, Marianela y Cristian pueden entrar con antonella2026* y ver el mosaico sin enlaces de descarga. La web no puede impedir capturas de pantalla de manera fiable; el bloqueo del clic derecho y de arrastre solo disuade guardados casuales.
