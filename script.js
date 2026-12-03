@@ -10,10 +10,11 @@ const mainInvitation = document.getElementById("invitacion");
 const backgroundMusic = document.getElementById("backgroundMusic");
 backgroundMusic.volume = 0.32;
 
-document.getElementById("openInvitation").addEventListener("click", () => {
-  cover.hidden = true;
-  coverAction.hidden = true;
-  mainInvitation.hidden = false;
+document.getElementById("openInvitation").addEventListener("click", (event) => {
+  const button = event.currentTarget;
+  button.disabled = true;
+  cover.classList.add("book-page-opening");
+  coverAction.classList.add("book-action-opening");
   document.body.classList.add("invitation-opened");
   backgroundMusic.play().catch(() => {
     // El toque en el botón normalmente habilita el audio; reintentar en el siguiente toque si el navegador lo bloquea.
@@ -23,7 +24,13 @@ document.getElementById("openInvitation").addEventListener("click", () => {
     };
     document.addEventListener("pointerdown", retryMusic, { once: true });
   });
-  mainInvitation.scrollIntoView({ behavior: "smooth", block: "start" });
+  const openingTime = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 50 : 1050;
+  window.setTimeout(() => {
+    cover.hidden = true;
+    coverAction.hidden = true;
+    mainInvitation.hidden = false;
+    mainInvitation.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, openingTime);
 });
 
 const countdown = document.getElementById("countdown");
